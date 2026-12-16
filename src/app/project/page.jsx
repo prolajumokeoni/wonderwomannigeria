@@ -24,6 +24,45 @@ export default function ProjectsPage() {
 
   const projects = [
     {
+      id: 10,
+      category: "education",
+      title: "Diplomat for a Day",
+      year: "December 2026",
+      tagline: "Beyond the classroom, inside the High Commission",
+      images: [
+        "/images/projects/d4d/d4d.webp",
+        "/images/projects/d4d/d4d2.webp",
+        "/images/projects/d4d/d4d3.webp",
+        "/images/projects/d4d/d4d4.webp",
+        "/images/projects/d4d/d4d5.webp",
+        "/images/projects/d4d/d4d6.webp",
+        "/images/projects/d4d/d4d7.webp",
+        "/images/projects/d4d/d4d8.webp",
+        "/images/projects/d4d/d4d9.webp",
+        "/images/projects/d4d/d4d10.webp",
+        "/images/projects/d4d/d4d11.webp",
+      ],
+      description: "With the High Commission of Canada in Nigeria, we took five senior secondary school students from Government Secondary School, Kuje, inside a working diplomatic mission for a day. The girls moved through the Political, Development Cooperation, Gender, Trade, Immigration, Security and Common Services sections, met Nigerian and Canadian professionals who shared their own career journeys, and discovered paths they had never imagined.",
+      objectives: [
+        "Welcome & Firsts – The girls were welcomed by Colton Brydges, First Political Secretary, and for many it was a first encounter with security procedures, access controls and elevators.",
+        "Political Section – Diplomacy, bilateral relations between Canada and Nigeria, diplomatic immunity, election observation and the role of political reporting.",
+        "Development Cooperation – Canada's priorities in Nigeria: healthcare, sexual and reproductive health and rights, climate resilience, inclusive economic growth and women's economic empowerment.",
+        "Women in Diplomacy – The Gender portfolio lead, the Trade and International Business Development team and colleagues shared how they found their voice, their purpose and their careers, including a Nigerian professional who built an international career without studying abroad.",
+        "Immigration, Security & Consular – Passports and visas, international movement, diplomatic security, emergency preparedness and the administrative, financial and operational work behind a mission's daily life.",
+        "Lunch & Reflection – Lunch on the High Commission's outdoor patio, then a final exchange where the girls shared their impressions and asked further questions."
+      ],
+      impact: {
+        stats: [
+          "Participants: Five senior secondary school students from Government Secondary School, Kuje, Abuja",
+          "Date: 15 December 2026, High Commission of Canada in Nigeria, Abuja",
+          "Departments: Political, Development Cooperation, Gender, Trade, Immigration, Security, Readiness & Preparedness, Common Services and Consular",
+          "Hosts: Colton Brydges (First Political Secretary), Arash Irantalab (Acting High Commissioner), Martin Osubor and teams across the mission",
+          "Takeaway: The girls left knowing their questions are valid and that a career in international affairs is within reach"
+        ],
+        story: "One observation stayed with us: how hesitant the girls were to speak up through most of the day. By the end they were asking questions, sharing their impressions, and had been told repeatedly not to let anyone place limits on what they can achieve. You belong in the room, you deserve to ask the questions, and you have every right to dream beyond what you already know."
+      }
+    },
+    {
       id: 1,
       category: "mhhm",
       title: "Plastics for Pads Project",
