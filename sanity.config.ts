@@ -15,6 +15,9 @@ export default defineConfig({
   },
   plugins: [
     structureTool({structure}),
-    visionTool({defaultApiVersion: apiVersion}),
+    // Query playground, for local development only
+    ...(process.env.NODE_ENV === 'development'
+      ? [visionTool({defaultApiVersion: apiVersion})]
+      : []),
   ],
 })
