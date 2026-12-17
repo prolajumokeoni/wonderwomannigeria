@@ -28,7 +28,7 @@ export default function ProjectsPage() {
       category: "education",
       title: "Diplomat for a Day",
       year: "December 2026",
-      tagline: "Beyond the classroom, inside the High Commission",
+      tagline: "From the classroom to inside the High Commission",
       images: [
         "/images/projects/d4d/d4d.webp",
         "/images/projects/d4d/d4d2.webp",
@@ -42,7 +42,7 @@ export default function ProjectsPage() {
         "/images/projects/d4d/d4d10.webp",
         "/images/projects/d4d/d4d11.webp",
       ],
-      description: "With the High Commission of Canada in Nigeria, we took five senior secondary school students from Government Secondary School, Kuje, inside a working diplomatic mission for a day. The girls moved through the Political, Development Cooperation, Gender, Trade, Immigration, Security and Common Services sections, met Nigerian and Canadian professionals who shared their own career journeys, and discovered paths they had never imagined.",
+      description: "In collaboration with the High Commission of Canada in Nigeria, we gave five senior secondary school students from Government Secondary School, Kuje, the opportunity to look behind the scenes of a working diplomatic mission for one day.\n\nThe SS3 girls moved through the Political, Development Cooperation, Trade, Immigration, Security and Common Services sections respectively, met both Nigerian staff and Canadian diplomats who shared their own career journeys, and discovered paths they had never imagined.",
       objectives: [
         "Welcome & Firsts – The girls were welcomed by Colton Brydges, First Political Secretary, and for many it was a first encounter with security procedures, access controls and elevators.",
         "Political Section – Diplomacy, bilateral relations between Canada and Nigeria, diplomatic immunity, election observation and the role of political reporting.",
@@ -56,7 +56,7 @@ export default function ProjectsPage() {
           "Participants: Five senior secondary school students from Government Secondary School, Kuje, Abuja",
           "Date: 15 December 2026, High Commission of Canada in Nigeria, Abuja",
           "Departments: Political, Development Cooperation, Gender, Trade, Immigration, Security, Readiness & Preparedness, Common Services and Consular",
-          "Hosts: Colton Brydges (First Political Secretary), Arash Irantalab (Acting High Commissioner), Martin Osubor and teams across the mission",
+          "Host: High Commission of Canada in Nigeria",
           "Takeaway: The girls left knowing their questions are valid and that a career in international affairs is within reach"
         ],
         story: "One observation stayed with us: how hesitant the girls were to speak up through most of the day. By the end they were asking questions, sharing their impressions, and had been told repeatedly not to let anyone place limits on what they can achieve. You belong in the room, you deserve to ask the questions, and you have every right to dream beyond what you already know."
@@ -423,7 +423,7 @@ function ProjectCard({ project }) {
           <h2 className="text-[1.75rem] md:text-[2rem] leading-tight font-bold tracking-[-0.02em] text-gray-900 dark:text-white">{project.title}</h2>
           <p className="mt-3 t-lead text-gray-500 dark:text-gray-400">{project.tagline}</p>
         </div>
-        <p className="t-lead text-gray-700 dark:text-gray-300">{project.description}</p>
+        <p className="t-lead whitespace-pre-line text-gray-700 dark:text-gray-300">{project.description}</p>
       </header>
 
       <ProjectGallery images={project.images} title={project.title} />
